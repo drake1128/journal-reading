@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LDL 降低與腦出血、失智：當年的文獻與錯誤結論的來源</title>
+<style>
+  :root{
+    --navy:#1a2740; --red:#ba181b; --blue:#0072bc; --ink:#2d3436; --mute:#636e72;
+    --line:#dcdde1; --bg:#f8f9fa; --redbg:#fff5f5; --bluebg:#e3f2fd; --yellow:#fff8e1; --greenbg:#e8f5e9; --green:#2e7d32;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",Arial,sans-serif;line-height:1.75;font-size:17px}
+  header{background:var(--navy);color:#fff;padding:44px 24px 36px}
+  header .wrap,main{max-width:980px;margin:0 auto}
+  header h1{margin:0 0 8px;font-size:1.9em;line-height:1.35;text-wrap:balance}
+  header h2{margin:0 0 18px;font-size:1.05em;font-weight:400;color:#b0c4de}
+  header p{margin:0;color:#dfe6e9;font-size:.92em}
+  main{padding:28px 24px 60px}
+  nav{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 20px;margin-bottom:28px;font-size:.93em}
+  nav a{color:var(--blue);text-decoration:none;margin-right:16px;white-space:nowrap}
+  nav a:hover{text-decoration:underline}
+  section{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 26px;margin:0 0 24px}
+  section>h2{margin:0 0 16px;color:var(--red);border-bottom:3px solid var(--red);padding-bottom:6px;font-size:1.4em}
+  h3{color:var(--blue);margin:26px 0 10px;font-size:1.12em}
+  h4{color:#555;margin:18px 0 6px;font-size:1em}
+  p{margin:10px 0}
+  strong{color:var(--red)}
+  a{color:var(--blue)}
+  sup a{text-decoration:none;font-weight:600}
+  .box{border-left:5px solid var(--red);background:var(--redbg);padding:14px 20px;border-radius:0 8px 8px 0;margin:16px 0}
+  .box.blue{border-color:var(--blue);background:var(--bluebg)}
+  .box.yellow{border-color:#f0b429;background:var(--yellow)}
+  .box.green{border-color:var(--green);background:var(--greenbg)}
+  .box p:first-child{margin-top:0}.box p:last-child{margin-bottom:0}
+  .verdict{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+  .verdict>div{border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:8px;padding:16px 18px;background:#fff}
+  .verdict>div.r{border-top-color:var(--red)}
+  .verdict h3{margin:0 0 6px}
+  .verdict .tag{display:inline-block;font-size:.8em;font-weight:700;padding:2px 10px;border-radius:12px;background:var(--bluebg);color:var(--blue);margin-bottom:8px}
+  .verdict .r .tag{background:var(--redbg);color:var(--red)}
+  .scroll{overflow-x:auto;margin:12px 0}
+  table{border-collapse:collapse;width:100%;font-size:.88em;min-width:640px}
+  th{background:var(--blue);color:#fff;text-align:left;padding:9px 10px;border:1px solid var(--blue);vertical-align:top}
+  td{padding:9px 10px;border:1px solid var(--line);vertical-align:top}
+  tbody tr:nth-child(even){background:#f0f4f8}
+  td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+  .tl{list-style:none;padding:0;margin:8px 0 0;border-left:3px solid var(--line)}
+  .tl li{position:relative;padding:4px 0 12px 22px}
+  .tl li::before{content:"";position:absolute;left:-8px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--red)}
+  .tl li.ok::before{background:var(--blue)}
+  .tl b{font-variant-numeric:tabular-nums;color:var(--navy)}
+  .legend{font-size:.85em;color:var(--mute)}
+  .legend i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--red);margin:0 5px 0 12px;vertical-align:middle}
+  .legend i.ok{background:var(--blue)}
+  figure{margin:16px 0}
+  figcaption{font-size:.85em;color:var(--mute);margin-top:6px}
+  svg text{font-family:inherit}
+  ol.refs{font-size:.86em;padding-left:1.6em}
+  ol.refs li{margin:5px 0;overflow-wrap:anywhere}
+  .note{font-size:.85em;color:var(--mute)}
+  footer{background:var(--navy);color:#b0c4de;text-align:center;padding:22px;font-size:.9em}
+  footer b{color:#fff}
+  @media(max-width:700px){.verdict{grid-template-columns:1fr}body{font-size:16px}section{padding:18px 16px}}
+  @media print{nav{display:none}section{break-inside:avoid-page;border:none}body{background:#fff}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>LDL 降太低，會腦出血、會失智？</h1>
+    <h2>Lower LDL-C, Intracerebral Hemorrhage and Dementia — 當年的文獻，以及結論為什麼走偏</h2>
+    <p>整理：謝慕揚 MD, PhD, FESC　|　2026-12-05　|　核心回顧：<a style="color:#b0c4de" href="https://doi.org/10.1161/ATV.0000000000000164">AHA Scientific Statement 2023 — Aggressive LDL-C Lowering and the Brain</a></p>
+  </div>
+</header>
+
+<main>
+
+<nav>
+  <a href="#s1">1. 結論</a><a href="#s2">2. 時間軸</a><a href="#s3">3. 腦出血 ICH</a><a href="#s4">4. 失智 Dementia</a><a href="#s5">5. 錯誤來源總整理</a><a href="#s6">6. 還沒被推翻的部分</a><a href="#s7">7. 臨床應用</a><a href="#refs">參考文獻</a>
+</nav>
+
+<section id="s1">
+  <h2>1. 先講結論</h2>
+  <p>兩個疑慮的命運不一樣。失智這一條，基本上被推翻。腦出血這一條，風險是真的，只是很小，而且當年被解讀得太大。</p>
+  <div class="verdict">
+    <div class="r">
+      <span class="tag">ICH：小而真實，被放大解讀</span>
+      <h3>腦出血 (intracerebral hemorrhage)</h3>
+      <p>源頭是 1989 年 MRFIT 的觀察性資料，加上 2006 年 SPARCL 的一個 post hoc 發現 (55 vs 33 例)。</p>
+      <p>不含 SPARCL 的 RCT 統合分析，信賴區間都跨過 1.0。把 SPARCL 加進去之後則達顯著：每降 1 mmol/L，RR 1.17–1.21。PCSK9 inhibitor 把 LDL-C 降到更低，沒有看到額外訊號。</p>
+      <p>絕對風險很小：西方族群每 10,000 人治療 5 年約多 5–10 例，華人族群估計 10–20 例。</p>
+    </div>
+    <div>
+      <span class="tag">Dementia：基本推翻</span>
+      <h3>失智與認知功能</h3>
+      <p>源頭是個案通報、兩個小型 6 個月 RCT、晚年低膽固醇的觀察性研究，以及 PCSK9 inhibitor 早期試驗的不良事件通報。</p>
+      <p>專門設計的認知試驗 EBBINGHAUS 是陰性。CTT 2026 用雙盲 RCT 個人資料重算，認知障礙沒有超額。</p>
+      <p>遺傳研究與 2024 Lancet Commission 的方向剛好相反：中年高 LDL-C 才是危險因子。</p>
+    </div>
+  </div>
+  <div class="box blue">
+    <p><b>總結一句：</b>錯的不是資料，是推論。把「通報」當成「發生率」，把「晚年量到的低膽固醇」當成「失智的原因」，把「相對風險 1.2」當成「不該降 LDL-C 的理由」。</p>
+  </div>
+</section>
+
+<section id="s2">
+  <h2>2. 時間軸：疑慮怎麼出現，又怎麼被檢驗</h2>
+  <p class="legend">圖例：<i></i>提出疑慮的文獻<i class="ok"></i>檢驗或反證的文獻</p>
+  <ul class="tl">
+    <li><b>1989</b>　MRFIT 篩檢世代 35 萬男性：總膽固醇 &lt;160 mg/dL 者，顱內出血死亡風險 3 倍，且只出現在舒張壓 ≥90 mmHg 的人。<sup><a href="#r1">1</a></sup></li>
+    <li><b>2000 / 2004</b>　Muldoon 兩個 6 個月 RCT：lovastatin、simvastatin 組在部分神經心理測驗「進步比較少」。<sup><a href="#r26">26</a>,<a href="#r27">27</a></sup></li>
+    <li><b>2003</b>　Wagstaff：FDA MedWatch 60 例 statin 相關記憶喪失個案報告。<sup><a href="#r28">28</a></sup></li>
+    <li class="ok"><b>2002</b>　PROSPER (70–82 歲，n=5,804) 與 HPS (n=20,536)：認知功能沒有差別。<sup><a href="#r35">35</a>,<a href="#r36">36</a></sup></li>
+    <li><b>2005</b>　Mielke：70 歲以後總膽固醇越高，失智風險越低。<sup><a href="#r30">30</a></sup></li>
+    <li><b>2006</b>　SPARCL：atorvastatin 80 mg 降低總中風，但出血性中風 55 vs 33 例。<sup><a href="#r4">4</a>,<a href="#r5">5</a></sup></li>
+    <li class="ok"><b>2007</b>　Honolulu-Asia Aging Study：失智者的膽固醇在診斷前至少 15 年就開始下降。<sup><a href="#r31">31</a></sup></li>
+    <li><b>2009</b>　日本 Ibaraki：LDL-C &lt;80 mg/dL 者腦實質出血死亡風險最高。<sup><a href="#r2">2</a></sup></li>
+    <li class="ok"><b>2011–2012</b>　Hackam、McKinney 兩個 RCT 統合分析：statin 與 ICH 無顯著關聯。<sup><a href="#r13">13</a>,<a href="#r14">14</a></sup></li>
+    <li><b>2012</b>　美國 FDA 依不良事件通報系統，在 statin 仿單加上認知副作用警語。<sup><a href="#r37">37</a></sup></li>
+    <li><b>2015</b>　OSLER、ODYSSEY LONG TERM：PCSK9 inhibitor 組神經認知事件通報較多；2016 年網絡統合分析 OR 2.34。<sup><a href="#r32">32</a>–<a href="#r34">34</a></sup></li>
+    <li class="ok"><b>2017</b>　EBBINGHAUS：evolocumab 對認知功能不劣於安慰劑。同年 Copenhagen 孟德爾隨機化：PCSK9、HMGCR 變異造成的低 LDL-C 不增加失智。<sup><a href="#r38">38</a>,<a href="#r40">40</a></sup></li>
+    <li><b>2019</b>　開灤世代 (LDL-C &lt;70 mg/dL 的 ICH 風險較高)、Women's Health Study (RR 2.17)、China Kadoorie Biobank 遺傳分析。<sup><a href="#r8">8</a>–<a href="#r10">10</a></sup></li>
+    <li class="ok"><b>2019–2020</b>　ODYSSEY OUTCOMES、FOURIER 中風分析：出血性中風沒有增加；TST 目標 &lt;70 mg/dL 也沒有顯著差異。<sup><a href="#r18">18</a>–<a href="#r20">20</a></sup></li>
+    <li class="ok"><b>2023</b>　AHA Scientific Statement：現有證據不支持積極降 LDL-C 會傷腦。<sup><a href="#r24">24</a></sup></li>
+    <li class="ok"><b>2024</b>　Lancet Commission 把「中年高 LDL-C」列為失智的可修正危險因子。<sup><a href="#r43">43</a></sup></li>
+    <li class="ok"><b>2026</b>　CTT：雙盲 RCT 個人資料顯示，仿單上的認知障礙與 statin 無因果關係，建議修改仿單。<sup><a href="#r46">46</a></sup></li>
+  </ul>
+</section>
+
+<section id="s3">
+  <h2>3. 腦出血：當年的文獻與後來的檢驗</h2>
+
+  <h3>3.1 提出疑慮的文獻</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th style="width:21%">研究</th><th style="width:21%">設計</th><th>發現</th><th style="width:27%">問題在哪裡</th></tr></thead>
+    <tbody>
+      <tr><td>MRFIT 篩檢世代<br>Iso, NEJM 1989<sup><a href="#r1">1</a></sup></td><td>觀察性；350,977 名男性，追蹤 6 年；死亡診斷書判定中風型別</td><td>總膽固醇 &lt;160 mg/dL：顱內出血死亡 3 倍 (P=0.05)</td><td>關聯只出現在舒張壓 ≥90 mmHg 者。沒有任何人是吃藥降下來的。</td></tr>
+      <tr><td>Ibaraki Prefectural Health Study<br>Noda, Circulation 2009<sup><a href="#r2">2</a></sup></td><td>觀察性；91,219 人，264 例腦實質出血死亡</td><td>相對於 LDL-C &lt;80 mg/dL，≥140 mg/dL 者 HR 0.45 (0.30–0.69)</td><td>觀察性。終點是死亡，不是發生率。LDL-C 以 Friedewald 公式估算。</td></tr>
+      <tr><td>HPS 腦血管疾病次族群<br>Collins, Lancet 2004<sup><a href="#r3">3</a></sup></td><td>RCT 次族群；simvastatin 40 mg</td><td>既往腦血管疾病者 (n=3,280) 出血性中風 21 vs 11 例 (1.3% vs 0.7%)‡</td><td>整體試驗 51 vs 53 例，RR 0.95 (0.65–1.40)。次族群只有 32 個事件。</td></tr>
+      <tr><td>SPARCL<br>Amarenco, NEJM 2006<sup><a href="#r4">4</a></sup>；Goldstein, Neurology 2008<sup><a href="#r5">5</a></sup></td><td>RCT；4,731 名近期中風或 TIA；atorvastatin 80 mg</td><td>出血性中風 55 vs 33 例；HR 1.68 (1.09–2.59)</td><td>post hoc 分析。與治療中的 LDL-C 值無關。詳見 3.3。</td></tr>
+      <tr><td>Wang, Stroke 2013<sup><a href="#r7">7</a></sup></td><td>23 個前瞻性世代的統合分析，143 萬人</td><td>LDL-C 高 vs 低：出血性中風 RR 0.62 (0.41–0.92)</td><td>把觀察性研究的偏差一起合併，信賴區間變窄，偏差沒有變小。</td></tr>
+      <tr><td>開灤世代<br>Ma, Neurology 2019<sup><a href="#r8">8</a></sup></td><td>觀察性；96,043 人，753 例 ICH</td><td>LDL-C 50–69 mg/dL：HR 1.65 (1.32–2.05)；&lt;50 mg/dL：HR 2.69 (2.03–3.57)</td><td>觀察性。排除降脂藥使用者後結果不變，所以講的是「原生的低 LDL-C」，不是治療後的低 LDL-C。</td></tr>
+      <tr><td>Women's Health Study<br>Rist, Neurology 2019<sup><a href="#r9">9</a></sup></td><td>觀察性；27,937 名女性，19.3 年</td><td>LDL-C &lt;70 mg/dL：RR 2.17 (1.05–4.48)</td><td>總共 137 例出血性中風。LDL-C ≥160 mg/dL 也是 RR 1.53，呈 U 型。</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>3.2 後來的檢驗：隨機試驗怎麼說</h3>
+  <figure>
+    <div class="scroll"><svg id="forest" viewBox="0 0 900 564" style="width:100%;min-width:640px;height:auto" role="img" aria-label="出血性中風或腦出血的相對風險森林圖"></svg></div>
+    <figcaption>圖：各研究的出血性中風或 ICH 效果估計值與 95% CI (對數刻度)。紅色為提出疑慮的 SPARCL，藍色為其他隨機試驗與統合分析。CTT 與 Sun 的估計值是「每降 1 mmol/L」，其餘為治療組對照組的比較，刻度不完全相同。數字取自各篇摘要或 PMC 全文。</figcaption>
+  </figure>
+  <div class="scroll">
+  <table>
+    <thead><tr><th style="width:30%">研究</th><th style="width:28%">對象</th><th>出血性中風 / ICH</th></tr></thead>
+    <tbody>
+      <tr><td>Hackam, Circulation 2011<sup><a href="#r13">13</a></sup></td><td>23 個 RCT + 19 個觀察性研究，248,391 人</td><td class="n">RCT：RR 1.10 (0.86–1.41)<br>世代：RR 0.94 (0.81–1.10)</td></tr>
+      <tr><td>McKinney &amp; Kostis, Stroke 2012<sup><a href="#r14">14</a></sup></td><td>31 個 statin RCT，182,803 人</td><td class="n">OR 1.08 (0.88–1.32)；與達到的 LDL-C 無關</td></tr>
+      <tr><td>Judge, J Stroke Cerebrovasc Dis 2019<sup><a href="#r15">15</a></sup></td><td>39 個降脂 RCT，287,651 人</td><td class="n">全體 OR 1.12 (0.98–1.28)<br>次級預防 OR 1.18 (1.00–1.38)</td></tr>
+      <tr><td>CTT, Lancet 2010<sup><a href="#r6">6</a></sup></td><td>26 個 statin RCT 個人資料，約 17 萬人</td><td class="n">每降 1 mmol/L：RR 1.12 (0.93–1.35)<br>加入 SPARCL、CORONA：RR 1.21 (1.05–1.41)</td></tr>
+      <tr><td>CTT, Lancet 2012<sup><a href="#r47">47</a></sup></td><td>27 個 statin RCT 個人資料</td><td class="n">每降 1 mmol/L：RR 1.15 (0.97–1.38)</td></tr>
+      <tr><td>Sun, Nat Med 2019 的試驗統合分析<sup><a href="#r10">10</a></sup></td><td>statin、ezetimibe、PCSK9 inhibitor 大型試驗</td><td class="n">每降 1 mmol/L：RR 1.17 (1.03–1.32)</td></tr>
+      <tr><td>IMPROVE-IT, NEJM 2015<sup><a href="#r16">16</a></sup></td><td>ACS 後 ezetimibe + simvastatin，LDL-C 53.7 vs 69.5 mg/dL</td><td class="n">0.8% vs 0.6%；HR 1.38 (0.93–2.04)，P=0.11<sup><a href="#r50">50</a></sup></td></tr>
+      <tr><td>FOURIER 中風分析, Stroke 2020<sup><a href="#r18">18</a></sup></td><td>evolocumab，27,564 人，LDL-C 中位數 0.8 mmol/L</td><td class="n">0.21% vs 0.18%；HR 1.16 (0.68–1.98)</td></tr>
+      <tr><td>ODYSSEY OUTCOMES, Circulation 2019<sup><a href="#r19">19</a></sup></td><td>alirocumab，18,924 人</td><td class="n">HR 0.83 (0.42–1.65)</td></tr>
+      <tr><td>TST, NEJM 2020<sup><a href="#r20">20</a></sup></td><td>缺血性中風後，目標 &lt;70 vs 90–110 mg/dL</td><td class="n">18 vs 13 例 (1.3% vs 0.9%)，差異不顯著。治療中的低 LDL-C 不是 ICH 的預測因子<sup><a href="#r51">51</a></sup></td></tr>
+      <tr><td>Patti, EHJ-CVP 2023<sup><a href="#r21">21</a></sup></td><td>10 個 RCT，達到 LDL-C &lt;40 mg/dL 者 38,427 人</td><td class="n">OR 0.89 (0.66–1.20)</td></tr>
+      <tr><td>Li, J Stroke Cerebrovasc Dis 2025<sup><a href="#r22">22</a></sup></td><td>網絡統合分析，271,411 人</td><td class="n">statin 與 PCSK9 inhibitor 均無顯著增加</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>3.3 為什麼會錯：逐一拆解</h3>
+
+  <h4>(1) 「低膽固醇的人」不等於「被治療到低 LDL-C 的人」</h4>
+  <p>MRFIT 的年代還沒有 statin。開灤世代排除降脂藥使用者之後，結果不變。<sup><a href="#r8">8</a></sup> 這些研究講的都是原生的低膽固醇，不能直接換算成「把 LDL-C 治療到 55 mg/dL 的風險」。</p>
+  <p>一般的解釋是：原生的低膽固醇可能是酗酒、肝病、營養不良的標記。這一點是推論，上述幾篇原文並沒有直接證明。而且干擾解釋不了全部：China Kadoorie Biobank 的遺傳分析方向相同 (見第 6 節)。</p>
+
+  <h4>(2) 高血壓：重要的共同因子，但證據並不一致</h4>
+  <p>支持的一面：MRFIT 的關聯只出現在舒張壓 ≥90 mmHg 的人。<sup><a href="#r1">1</a></sup> SPARCL 出血前最後一次門診為第二期高血壓者，HR 6.19 (1.47–26.11)。<sup><a href="#r5">5</a></sup> TST 也是：未控制的高血壓 HR 2.51 (1.01–6.31)，治療中的低 LDL-C 則不是預測因子。<sup><a href="#r51">51</a></sup></p>
+  <p>不支持的一面：開灤世代沒有看到高血壓或舒張壓的效果修飾。<sup><a href="#r8">8</a></sup> China Kadoorie Biobank 的作者直接寫，LDL-C 與 ICH 的關聯不受基線血壓影響，先前報告的交互作用可能是偶然。<sup><a href="#r10">10</a></sup></p>
+  <p>比較站得住的說法是：血壓是 ICH 最強、也最能處理的危險因子。但不能說 LDL-C 的訊號全是血壓造成的。</p>
+
+  <h4>(3) SPARCL：post hoc、事件少、而且和 LDL-C 值對不上</h4>
+  <p>先講三個事實：</p>
+  <ol>
+    <li>出血性中風不是預先設定的終點，總共 88 個事件。</li>
+    <li>收案時 2% 的病人本身就是出血性中風，這群人的再出血風險是 HR 5.65 (2.82–11.30)。</li>
+    <li>在 atorvastatin 組裡，最近一次 LDL-C 值與出血風險沒有關係。<sup><a href="#r5">5</a></sup></li>
+  </ol>
+  <p>第三點最關鍵。如果是「LDL-C 太低」造成出血，應該看得到劑量反應。結果沒有。這個訊號比較像高劑量 statin 用在腦血管病變族群的問題，而不是 LDL-C 數值的問題。TST 的結果相同：治療中的低 LDL-C 不是 ICH 的預測因子。<sup><a href="#r51">51</a></sup></p>
+
+  <h4>(4) 把最低的 LDL-C 交給非 statin 藥物，訊號沒有跟著變大</h4>
+  <p>FOURIER 有 10% 的病人 LDL-C &lt;0.5 mmol/L (約 19 mg/dL)，十項預設安全事件都與 LDL-C 值無關。<sup><a href="#r17">17</a></sup> ODYSSEY OUTCOMES、達到 &lt;40 mg/dL 的統合分析也沒有訊號。<sup><a href="#r19">19</a>,<a href="#r21">21</a></sup> 「越低越出血」這個說法，在目前最低的一群人身上沒有成立。</p>
+
+  <h4>(5) 相對風險掩蓋了絕對數字</h4>
+  <p>Judge 的估算：次級預防每 1,000 人治療 1 年，少 9.17 例缺血性中風，多 0.48 例 ICH，淨減少 8.69 例中風。<sup><a href="#r15">15</a></sup> Collins 的估算：10,000 人治療 5 年，多 5–10 例出血性中風，同時避免約 1,000 例重大血管事件 (次級預防)。<sup><a href="#r23">23</a></sup></p>
+</section>
+
+<section id="s4">
+  <h2>4. 失智與認知：當年的文獻與後來的檢驗</h2>
+
+  <h3>4.1 提出疑慮的文獻</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th style="width:22%">研究</th><th style="width:22%">設計</th><th>發現</th><th style="width:28%">問題在哪裡</th></tr></thead>
+    <tbody>
+      <tr><td>Muldoon, Am J Med 2000<sup><a href="#r26">26</a></sup></td><td>RCT；209 人，lovastatin 20 mg，6 個月</td><td>注意力 (z 0.18)、精神動作速度 (z 0.17) 進步較少</td><td>不是退步，是「練習效應比安慰劑組小」。作者自己寫臨床意義不明。</td></tr>
+      <tr><td>Muldoon, Am J Med 2004<sup><a href="#r27">27</a></sup></td><td>RCT；308 人，simvastatin 10 / 40 mg，6 個月</td><td>部分測驗 z 差 0.17–0.18</td><td>多重檢定；其中一項有基線差異；沒有長期追蹤。</td></tr>
+      <tr><td>Wagstaff, Pharmacotherapy 2003<sup><a href="#r28">28</a></sup></td><td>FDA MedWatch 個案 60 例</td><td>約半數在 2 個月內出現記憶問題；停藥後 14/25 改善</td><td>沒有分母、沒有對照組；60 例中沒有任何一例有認知測驗結果。</td></tr>
+      <tr><td>Evans &amp; Golomb, Pharmacotherapy 2009<sup><a href="#r29">29</a></sup></td><td>問卷；171 名自述有認知副作用者</td><td>75% 判定「很可能或確定」與 statin 有關</td><td>收案條件就是「自認有副作用」。未設盲的再投藥無法排除 nocebo。</td></tr>
+      <tr><td>Mielke, Neurology 2005<sup><a href="#r30">30</a></sup></td><td>觀察性；392 名 70 歲長者，追蹤至 88 歲</td><td>總膽固醇每高 1 mmol/L，失智 HR 0.77 (0.61–0.96)</td><td>晚年才量膽固醇。作者自己就指出，量測時間點可能是關鍵。</td></tr>
+      <tr><td>OSLER-1/2<br>Sabatine, NEJM 2015<sup><a href="#r32">32</a></sup></td><td>開放標籤 RCT；evolocumab，4,465 人</td><td>神經認知事件 27 例 (0.9%) vs 5 例 (0.3%)<sup><a href="#r52">52</a></sup></td><td>病人與醫師都知道分組。事件與達到的 LDL-C 無關。同一個藥在雙盲的母試驗階段是平衡的：0.1% vs 0.3%。<sup><a href="#r52">52</a></sup></td></tr>
+      <tr><td>ODYSSEY LONG TERM<br>Robinson, NEJM 2015<sup><a href="#r33">33</a></sup></td><td>雙盲 RCT；alirocumab，2,341 人</td><td>神經認知事件 1.2% vs 0.5%</td><td>自發通報、未做正式認知評估、事件數少、未校正多重比較。</td></tr>
+      <tr><td>Lipinski, Eur Heart J 2016<sup><a href="#r34">34</a></sup></td><td>17 個 RCT 的網絡統合分析</td><td>神經認知不良事件 OR 2.34 (1.11–4.93)</td><td>數字主要來自上面兩個試驗，等於把同一個訊號再算一次。</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>4.2 後來的檢驗</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th style="width:30%">研究</th><th style="width:28%">設計</th><th>結果</th></tr></thead>
+    <tbody>
+      <tr><td>PROSPER, Lancet 2002<sup><a href="#r35">35</a></sup></td><td>RCT；5,804 名 70–82 歲，pravastatin，3.2 年</td><td>認知功能與失能無顯著影響</td></tr>
+      <tr><td>Ott, J Gen Intern Med 2015<sup><a href="#r37">37</a></sup></td><td>25 個安慰劑對照 RCT，46,836 人</td><td>認知測驗無不良影響 (SMD 0.01)</td></tr>
+      <tr><td>EBBINGHAUS, NEJM 2017<sup><a href="#r38">38</a></sup></td><td>RCT；1,204 人，CANTAB 正式認知測驗，19 個月</td><td>執行功能不劣性成立 (P&lt;0.001)；記憶、速度均無差異；與 LDL-C 值無關</td></tr>
+      <tr><td>FOURIER 全體, JACC 2020<sup><a href="#r39">39</a></sup></td><td>22,655 人自評 Everyday Cognition</td><td>認知下降 3.7% vs 3.6%；LDL-C &lt;20 mg/dL 者 3.8% vs ≥100 mg/dL 者 4.5%</td></tr>
+      <tr><td>Patti, EHJ-CVP 2023<sup><a href="#r21">21</a></sup></td><td>10 個 RCT，LDL-C &lt;40 mg/dL</td><td>神經認知疾患 OR 0.97 (0.91–1.04)</td></tr>
+      <tr><td>CTT, Lancet 2026<sup><a href="#r46">46</a></sup></td><td>19 個雙盲 RCT 個人資料，123,940 人，中位數 4.5 年</td><td>仿單所列 66 項不良反應僅 4 項達顯著 (肝功能、尿液成分、水腫)。認知障礙不在其中。</td></tr>
+      <tr><td>Benn, BMJ 2017<sup><a href="#r40">40</a></sup></td><td>孟德爾隨機化；111,194 名丹麥人</td><td>終身 LDL-C 低 1 mmol/L：任何失智 RR 0.66 (0.34–1.26)</td></tr>
+      <tr><td>Nordestgaard, Alzheimers Dement 2025<sup><a href="#r45">45</a></sup></td><td>藥物標的孟德爾隨機化；1,091,775 人</td><td>non-HDL-C 每低 1 mmol/L：HMGCR OR 0.24 (0.18–0.31)、NPC1L1 0.18 (0.12–0.25)、PCSK9 0.97 (0.70–1.35)</td></tr>
+      <tr><td>Iwagami, Lancet Healthy Longev 2021<sup><a href="#r41">41</a></sup></td><td>英國 CPRD 185 萬人</td><td>&lt;65 歲量到的 LDL-C 每高 1 SD，10 年後失智 RR 1.17 (1.08–1.27)</td></tr>
+      <tr><td>Lee, JNNP 2025<sup><a href="#r44">44</a></sup></td><td>韓國 11 家醫院，配對 108,980 人</td><td>LDL-C &lt;70 vs &gt;130 mg/dL：失智風險低 26%</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>4.3 為什麼會錯：逐一拆解</h3>
+
+  <h4>(1) 反向因果 (reverse causation)：是失智先讓膽固醇下降</h4>
+  <p>Honolulu-Asia Aging Study 追蹤 26 年，量了 5 次膽固醇。後來失智的人，膽固醇在診斷前至少 15 年就開始往下掉。<sup><a href="#r31">31</a></sup> 失智前驅期會體重減輕、進食減少、活動量下降，膽固醇跟著降。於是在 70 歲量膽固醇，自然會看到「膽固醇低的人比較容易失智」。</p>
+  <p>CPRD 的資料把這件事講得很清楚：越年輕量、追蹤越久，高 LDL-C 與失智的正相關越強；越晚量、追蹤越短，關聯越弱。<sup><a href="#r41">41</a></sup></p>
+
+  <h4>(2) 通報不是發生率</h4>
+  <p>FDA 2012 年的警語，依據是不良事件通報系統與個案文獻。<sup><a href="#r37">37</a></sup> 通報資料沒有分母，也沒有對照組。服用 statin 的是中老年人，記憶抱怨本來就常見。一旦「statin 會傷記憶」成為公開資訊，通報量還會再被帶動。</p>
+
+  <h4>(3) 未設盲加上預期心理 (nocebo)</h4>
+  <p>OSLER 是開放標籤試驗。病人知道自己打了新藥，也知道 LDL-C 降到 48 mg/dL。在這種情況下，「最近比較健忘」比較容易被說出口，也比較容易被記錄下來。最直接的證據在 Toth 的彙整分析：同一批病人在雙盲階段，神經認知事件是 0.1% vs 0.3%；進入開放標籤階段，變成 0.9% vs 0.3%。<sup><a href="#r52">52</a></sup>同一個藥到了雙盲的 FOURIER，再用正式認知測驗去量，差異就不見了。<sup><a href="#r38">38</a>,<a href="#r39">39</a></sup></p>
+
+  <h4>(4) 小樣本、多重檢定、替代指標</h4>
+  <p>Muldoon 兩個試驗各只有 200–300 人、6 個月，做了一整套神經心理測驗。差異是 0.18 個標準差，而且表現形式是「沒有跟著練習效應進步」。把這個結果外推成「長期會失智」，中間隔了好幾層。</p>
+
+  <h4>(5) 生物學上的合理性被高估</h4>
+  <p>「腦部含有全身約 25% 的膽固醇，所以降膽固醇會傷腦」這個說法滿有說服力的。不過腦內膽固醇幾乎都是在血腦屏障內自行合成，與血中 LDL-C 是兩個池子。<sup><a href="#r53">53</a></sup>合理的機轉，不等於真實的效果。</p>
+
+  <div class="box yellow">
+    <p><b>反方向也要小心。</b>觀察性研究顯示 statin 使用者失智較少 (OR 0.80, 0.75–0.86)。<sup><a href="#r42">42</a></sup> 這個結果同樣有偏差：已有認知退化的長者比較不會被開 statin，也比較容易停藥 (healthy-user bias 與反向因果)。RCT 的結論是「沒有傷害」，還不是「有保護」。</p>
+  </div>
+</section>
+
+<section id="s5">
+  <h2>5. 錯誤來源總整理</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th style="width:22%">錯誤類型</th><th>怎麼發生</th><th style="width:26%">代表例子</th><th style="width:22%">怎麼被揭穿</th></tr></thead>
+    <tbody>
+      <tr><td><strong>反向因果</strong><br>reverse causation</td><td>疾病前驅期先改變了暴露值</td><td>晚年低膽固醇與失智<sup><a href="#r30">30</a></sup></td><td>重複量測的長期世代<sup><a href="#r31">31</a></sup>；依量測年齡分層<sup><a href="#r41">41</a></sup></td></tr>
+      <tr><td><strong>干擾</strong><br>confounding</td><td>原生的低膽固醇可能是其他疾病的標記 (推論，未經上述原文證實)</td><td>MRFIT、Ibaraki、開灤<sup><a href="#r1">1</a>,<a href="#r2">2</a>,<a href="#r8">8</a></sup></td><td>RCT 的效果量遠小於觀察性研究 (1.2 vs 2–3 倍)<sup><a href="#r6">6</a>,<a href="#r13">13</a>–<a href="#r15">15</a></sup></td></tr>
+      <tr><td><strong>暴露定義錯置</strong></td><td>把「天生低」當成「治療後低」</td><td>用社區世代推論 statin 的風險</td><td>PCSK9 inhibitor 試驗的極低 LDL-C 次分析<sup><a href="#r17">17</a></sup></td></tr>
+      <tr><td><strong>共同危險因子沒有一起看</strong></td><td>未控制的高血壓是 ICH 更強的預測因子</td><td>MRFIT 舒張壓 ≥90 mmHg<sup><a href="#r1">1</a></sup></td><td>SPARCL、TST 的血壓分析<sup><a href="#r5">5</a>,<a href="#r51">51</a></sup>；但 CKB 未見交互作用<sup><a href="#r10">10</a></sup></td></tr>
+      <tr><td><strong>post hoc 與少量事件</strong></td><td>非預設終點、事件數少，容易出現偶然的顯著</td><td>SPARCL 88 例；HPS 次族群 32 例</td><td>與達到的 LDL-C 值無劑量反應<sup><a href="#r5">5</a>,<a href="#r14">14</a>,<a href="#r51">51</a></sup></td></tr>
+      <tr><td><strong>通報偏差與 nocebo</strong></td><td>未設盲、自發通報、預期心理</td><td>FDA 通報系統；OSLER<sup><a href="#r28">28</a>,<a href="#r32">32</a></sup></td><td>雙盲階段事件平衡<sup><a href="#r52">52</a></sup>；正式測驗<sup><a href="#r38">38</a></sup>；CTT 2026<sup><a href="#r46">46</a></sup></td></tr>
+      <tr><td><strong>重複計算</strong></td><td>統合分析合併的是同一批有偏差的資料</td><td>Wang 2013；Lipinski 2016<sup><a href="#r7">7</a>,<a href="#r34">34</a></sup></td><td>換一種研究設計做三角驗證</td></tr>
+      <tr><td><strong>相對風險取代絕對風險</strong></td><td>HR 1.68 聽起來很大，絕對差異是 22 例</td><td>SPARCL 的解讀</td><td>淨效益計算<sup><a href="#r15">15</a>,<a href="#r23">23</a></sup></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box">
+    <p><b>共同的教訓：</b>觀察到的關聯，要先問暴露是怎麼來的、什麼時候量的、有沒有設盲。三個問題有一個答不上來，就先不要下因果結論。</p>
+  </div>
+</section>
+
+<section id="s6">
+  <h2>6. 還沒有被完全推翻的部分</h2>
+  <p>把當年的結論全部說成「錯誤」，也不精確。以下幾點目前仍然成立，或者還沒有答案。</p>
+  <ol>
+    <li><strong>降 LDL-C 與出血性中風之間，很可能有一個小的真實效應。</strong>RCT 統合分析的點估計一致落在 1.08–1.21。CTT 2010 是每降 1 mmol/L RR 1.12 (0.93–1.35)，加入 SPARCL 與 CORONA 後為 1.21 (1.05–1.41)，P=0.01。<sup><a href="#r6">6</a></sup> CTT 2012 是 1.15 (0.97–1.38)，換算約每 1,000 人治療 5 年多 0.5 例。<sup><a href="#r47">47</a></sup> Sun 納入 ezetimibe 與 PCSK9 inhibitor 試驗後是 1.17 (1.03–1.32)。<sup><a href="#r10">10</a></sup> Collins 2016 的用詞是「probably」。<sup><a href="#r23">23</a></sup></li>
+    <li><strong>遺傳證據的方向支持 LDL-C 與 ICH 有反向因果關係。</strong>China Kadoorie Biobank：LDL-C 每低 1 mmol/L，觀察性 RR 1.16 (1.08–1.25)，遺傳性 RR 1.13 (0.91–1.40)。遺傳估計的信賴區間跨過 1，但與試驗結果一致。<sup><a href="#r10">10</a></sup> 歐洲族群：遺傳性 LDL-C 每高 1 mmol/L，ICH OR 0.59 (0.42–0.82)。<sup><a href="#r11">11</a></sup> Sun 的作者認為試驗中的 ICH 超額「很可能來自 LDL-C 降低本身」，同時估計華人每 10,000 人治療 5 年多 10–20 例 ICH，西方族群為 5–10 例。結論仍是：在中國降 LDL-C 對整體中風與心血管疾病有淨效益。</li>
+    <li><strong>另一種看法：是 statin 這類藥的特性，不只是 LDL-C。</strong>藥物標的孟德爾隨機化顯示 HMGCR 變異與 ICH (尤其深部) 有關，PCSK9、NPC1L1 則不明顯。<sup><a href="#r12">12</a></sup> 這與 PCSK9 inhibitor 試驗沒有訊號的結果相符，但與上一點 Sun 的看法不同。這個問題目前沒有定論。</li>
+    <li><strong>已經出過血的病人，證據最薄。</strong>AHA 2023 聲明直接寫明這群人的資料不足。<sup><a href="#r24">24</a></sup> 腦葉出血後 statin 該續用還是停用，要等 SATURN 試驗 (NCT03936361)。截至 2026 年 12 月，PubMed 上只查得到試驗設計論文。<sup><a href="#r25">25</a></sup></li>
+    <li><strong>「低 LDL-C 與失智」的觀察性報告還會繼續出現。</strong>2026 年就有中風後世代與老年新使用者的分析得到這個方向的結果。<sup><a href="#r48">48</a>,<a href="#r49">49</a></sup> 這些都是晚年或已罹病族群，正好是反向因果最強的情境。</li>
+  </ol>
+</section>
+
+<section id="s7">
+  <h2>7. 臨床應用</h2>
+  <div class="box green">
+    <p><b>可以放心的：</b></p>
+    <ol>
+      <li>沒有腦出血病史的 ASCVD 病人，不需要因為擔心 ICH 或失智而放寬 LDL-C 目標。</li>
+      <li>LDL-C 降到 &lt;40 mg/dL，甚至 &lt;20 mg/dL，目前沒有看到出血或認知的訊號。追蹤時間以 2–3 年為主，更長期的資料仍在累積。</li>
+      <li>病人抱怨吃 statin 後記憶變差，先評估其他原因 (睡眠、憂鬱、藥物、甲狀腺、B12)，不必直接歸因於 statin。</li>
+    </ol>
+  </div>
+  <div class="box yellow">
+    <p><b>需要個別考量的：</b></p>
+    <ol>
+      <li>既往 ICH，特別是腦葉出血、疑似 cerebral amyloid angiopathy、多發 microbleeds：高強度 statin 的利弊要個別討論。缺血風險高的病人，非 statin 藥物是合理的選項。</li>
+      <li>血壓一定要控制好。SPARCL 與 TST 裡，未控制的高血壓都是 ICH 的預測因子，治療中的 LDL-C 值則不是。</li>
+      <li>東亞族群 ICH 佔比高，絕對風險要用本地的發生率換算。China Kadoorie Biobank 的估計是西方族群的兩倍左右 (10–20 例 vs 5–10 例，每 10,000 人 5 年)。<sup><a href="#r10">10</a></sup></li>
+    </ol>
+  </div>
+  <p class="note">只是提出來供參考：以上是文獻整理，不是指引。個別病人的決定仍以臨床判斷為準。</p>
+</section>
+
+<section id="refs">
+  <h2>參考文獻</h2>
+  <p class="note">所有文獻均經 PubMed 查核 PMID 與 DOI。內文數字已對過 PubMed 摘要或 PubMed Central 全文 (CTT 2010、CTT 2012、Sun 2019)。唯一例外標示 ‡：HPS 既往腦血管疾病次族群的 21 vs 11 例，Lancet 原文無法取得，數字由兩篇引用該試驗的二手文獻交叉確認，尚未直接核對原文表格。</p>
+  <ol class="refs">
+    <li id="r1">Iso H, Jacobs DR, Wentworth D, et al. Serum cholesterol levels and six-year mortality from stroke in 350,977 men screened for the Multiple Risk Factor Intervention Trial. <a href="https://doi.org/10.1056/NEJM198904063201405"><i>N Engl J Med</i>. 1989;320(14):904-10.</a> PMID 2619783</li>
+    <li id="r2">Noda H, Iso H, Irie F, et al. Low-density lipoprotein cholesterol concentrations and death due to intraparenchymal hemorrhage: the Ibaraki Prefectural Health Study. <a href="https://doi.org/10.1161/CIRCULATIONAHA.108.795666"><i>Circulation</i>. 2009;119(16):2136-45.</a> PMID 19364982</li>
+    <li id="r3">Collins R, Armitage J, Parish S, et al. Effects of cholesterol-lowering with simvastatin on stroke and other major vascular events in 20536 people with cerebrovascular disease or other high-risk conditions. <a href="https://doi.org/10.1016/S0140-6736(04)15690-0"><i>Lancet</i>. 2004;363(9411):757-67.</a> PMID 15016485</li>
+    <li id="r4">Amarenco P, Bogousslavsky J, Callahan A, et al. High-dose atorvastatin after stroke or transient ischemic attack. <a href="https://doi.org/10.1056/NEJMoa061894"><i>N Engl J Med</i>. 2006;355(6):549-59.</a> PMID 16899775</li>
+    <li id="r5">Goldstein LB, Amarenco P, Szarek M, et al. Hemorrhagic stroke in the Stroke Prevention by Aggressive Reduction in Cholesterol Levels study. <a href="https://doi.org/10.1212/01.wnl.0000296277.63350.77"><i>Neurology</i>. 2008;70(24 Pt 2):2364-70.</a> PMID 18077795</li>
+    <li id="r6">Cholesterol Treatment Trialists' (CTT) Collaboration. Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials. <a href="https://doi.org/10.1016/S0140-6736(10)61350-5"><i>Lancet</i>. 2010;376(9753):1670-81.</a> PMID 21067804</li>
+    <li id="r7">Wang X, Dong Y, Qi X, et al. Cholesterol levels and risk of hemorrhagic stroke: a systematic review and meta-analysis. <a href="https://doi.org/10.1161/STROKEAHA.113.001326"><i>Stroke</i>. 2013;44(7):1833-9.</a> PMID 23704101</li>
+    <li id="r8">Ma C, Gurol ME, Huang Z, et al. Low-density lipoprotein cholesterol and risk of intracerebral hemorrhage: a prospective study. <a href="https://doi.org/10.1212/WNL.0000000000007853"><i>Neurology</i>. 2019;93(5):e445-e457.</a> PMID 31266905</li>
+    <li id="r9">Rist PM, Buring JE, Ridker PM, et al. Lipid levels and the risk of hemorrhagic stroke among women. <a href="https://doi.org/10.1212/WNL.0000000000007454"><i>Neurology</i>. 2019;92(19):e2286-e2294.</a> PMID 30971484</li>
+    <li id="r10">Sun L, Clarke R, Bennett D, et al. Causal associations of blood lipids with risk of ischemic stroke and intracerebral hemorrhage in Chinese adults. <a href="https://doi.org/10.1038/s41591-019-0366-x"><i>Nat Med</i>. 2019;25(4):569-574.</a> PMID 30858617</li>
+    <li id="r11">Falcone GJ, Kirsch E, Acosta JN, et al. Genetically elevated LDL associates with lower risk of intracerebral hemorrhage. <a href="https://doi.org/10.1002/ana.25740"><i>Ann Neurol</i>. 2020;88(1):56-66.</a> PMID 32277781</li>
+    <li id="r12">Yu Z, Zhang L, Zhang G, et al. Lipids, apolipoproteins, statins, and intracerebral hemorrhage: a Mendelian randomization study. <a href="https://doi.org/10.1002/ana.26426"><i>Ann Neurol</i>. 2022;92(3):390-399.</a> PMID 35655417</li>
+    <li id="r13">Hackam DG, Woodward M, Newby LK, et al. Statins and intracerebral hemorrhage: collaborative systematic review and meta-analysis. <a href="https://doi.org/10.1161/CIRCULATIONAHA.111.055269"><i>Circulation</i>. 2011;124(20):2233-42.</a> PMID 22007076</li>
+    <li id="r14">McKinney JS, Kostis WJ. Statin therapy and the risk of intracerebral hemorrhage: a meta-analysis of 31 randomized controlled trials. <a href="https://doi.org/10.1161/STROKEAHA.112.655894"><i>Stroke</i>. 2012;43(8):2149-56.</a> PMID 22588266</li>
+    <li id="r15">Judge C, Ruttledge S, Costello M, et al. Lipid lowering therapy, low-density lipoprotein level and risk of intracerebral hemorrhage — a meta-analysis. <a href="https://doi.org/10.1016/j.jstrokecerebrovasdis.2019.02.018"><i>J Stroke Cerebrovasc Dis</i>. 2019;28(6):1703-1709.</a> PMID 30878368</li>
+    <li id="r16">Cannon CP, Blazing MA, Giugliano RP, et al. Ezetimibe added to statin therapy after acute coronary syndromes. <a href="https://doi.org/10.1056/NEJMoa1410489"><i>N Engl J Med</i>. 2015;372(25):2387-97.</a> PMID 26039521</li>
+    <li id="r17">Giugliano RP, Pedersen TR, Park JG, et al. Clinical efficacy and safety of achieving very low LDL-cholesterol concentrations with the PCSK9 inhibitor evolocumab: a prespecified secondary analysis of the FOURIER trial. <a href="https://doi.org/10.1016/S0140-6736(17)32290-0"><i>Lancet</i>. 2017;390(10106):1962-1971.</a> PMID 28859947</li>
+    <li id="r18">Giugliano RP, Pedersen TR, Saver JL, et al. Stroke prevention with the PCSK9 inhibitor evolocumab added to statin in high-risk patients with stable atherosclerosis. <a href="https://doi.org/10.1161/STROKEAHA.119.027759"><i>Stroke</i>. 2020;51(5):1546-1554.</a> PMID 32312223</li>
+    <li id="r19">Jukema JW, Zijlstra LE, Bhatt DL, et al. Effect of alirocumab on stroke in ODYSSEY OUTCOMES. <a href="https://doi.org/10.1161/CIRCULATIONAHA.119.043826"><i>Circulation</i>. 2019;140(25):2054-2062.</a> PMID 31707788</li>
+    <li id="r20">Amarenco P, Kim JS, Labreuche J, et al. A comparison of two LDL cholesterol targets after ischemic stroke. <a href="https://doi.org/10.1056/NEJMoa1910355"><i>N Engl J Med</i>. 2020;382(1):9.</a> PMID 31738483</li>
+    <li id="r21">Patti G, Spinoni EG, Grisafi L, et al. Safety and efficacy of very low LDL-cholesterol intensive lowering: a meta-analysis and meta-regression of randomized trials. <a href="https://doi.org/10.1093/ehjcvp/pvac049"><i>Eur Heart J Cardiovasc Pharmacother</i>. 2023;9(2):138-147.</a> PMID 36102667</li>
+    <li id="r22">Li W, Wu C, Li W, et al. LDL-cholesterol lowering agents (statins and PCSK9 inhibitors) and the risk of intracerebral hemorrhage: a network meta-analysis. <a href="https://doi.org/10.1016/j.jstrokecerebrovasdis.2025.108224"><i>J Stroke Cerebrovasc Dis</i>. 2025;34(2):108224.</a> PMID 39755190</li>
+    <li id="r23">Collins R, Reith C, Emberson J, et al. Interpretation of the evidence for the efficacy and safety of statin therapy. <a href="https://doi.org/10.1016/S0140-6736(16)31357-5"><i>Lancet</i>. 2016;388(10059):2532-2561.</a> PMID 27616593</li>
+    <li id="r24">Goldstein LB, Toth PP, Dearborn-Tomazos JL, et al. Aggressive LDL-C lowering and the brain: impact on risk for dementia and hemorrhagic stroke: a scientific statement from the American Heart Association. <a href="https://doi.org/10.1161/ATV.0000000000000164"><i>Arterioscler Thromb Vasc Biol</i>. 2023;43(10):e404-e442.</a> PMID 37706297</li>
+    <li id="r25">Marchina S, Yeatts SD, Foster LD, et al. Rationale and design of the Statin Use in Intracerebral Hemorrhage Patients (SATURN) trial. <a href="https://doi.org/10.1159/000538195"><i>Cerebrovasc Dis</i>. 2025;54(2):270-277.</a> PMID 38493765</li>
+    <li id="r26">Muldoon MF, Barger SD, Ryan CM, et al. Effects of lovastatin on cognitive function and psychological well-being. <a href="https://doi.org/10.1016/s0002-9343(00)00353-3"><i>Am J Med</i>. 2000;108(7):538-46.</a> PMID 10806282</li>
+    <li id="r27">Muldoon MF, Ryan CM, Sereika SM, et al. Randomized trial of the effects of simvastatin on cognitive functioning in hypercholesterolemic adults. <a href="https://doi.org/10.1016/j.amjmed.2004.07.041"><i>Am J Med</i>. 2004;117(11):823-9.</a> PMID 15589485</li>
+    <li id="r28">Wagstaff LR, Mitton MW, Arvik BM, et al. Statin-associated memory loss: analysis of 60 case reports and review of the literature. <a href="https://doi.org/10.1592/phco.23.7.871.32720"><i>Pharmacotherapy</i>. 2003;23(7):871-80.</a> PMID 12885101</li>
+    <li id="r29">Evans MA, Golomb BA. Statin-associated adverse cognitive effects: survey results from 171 patients. <a href="https://doi.org/10.1592/phco.29.7.800"><i>Pharmacotherapy</i>. 2009;29(7):800-11.</a> PMID 19558254</li>
+    <li id="r30">Mielke MM, Zandi PP, Sjögren M, et al. High total cholesterol levels in late life associated with a reduced risk of dementia. <a href="https://doi.org/10.1212/01.WNL.0000161870.78572.A5"><i>Neurology</i>. 2005;64(10):1689-95.</a> PMID 15911792</li>
+    <li id="r31">Stewart R, White LR, Xue QL, et al. Twenty-six-year change in total cholesterol levels and incident dementia: the Honolulu-Asia Aging Study. <a href="https://doi.org/10.1001/archneur.64.1.103"><i>Arch Neurol</i>. 2007;64(1):103-7.</a> PMID 17210816</li>
+    <li id="r32">Sabatine MS, Giugliano RP, Wiviott SD, et al. Efficacy and safety of evolocumab in reducing lipids and cardiovascular events. <a href="https://doi.org/10.1056/NEJMoa1500858"><i>N Engl J Med</i>. 2015;372(16):1500-9.</a> PMID 25773607</li>
+    <li id="r33">Robinson JG, Farnier M, Krempf M, et al. Efficacy and safety of alirocumab in reducing lipids and cardiovascular events. <a href="https://doi.org/10.1056/NEJMoa1501031"><i>N Engl J Med</i>. 2015;372(16):1489-99.</a> PMID 25773378</li>
+    <li id="r34">Lipinski MJ, Benedetto U, Escarcega RO, et al. The impact of proprotein convertase subtilisin-kexin type 9 serine protease inhibitors on lipid levels and outcomes in patients with primary hypercholesterolaemia: a network meta-analysis. <a href="https://doi.org/10.1093/eurheartj/ehv563"><i>Eur Heart J</i>. 2016;37(6):536-45.</a> PMID 26578202</li>
+    <li id="r35">Shepherd J, Blauw GJ, Murphy MB, et al. Pravastatin in elderly individuals at risk of vascular disease (PROSPER): a randomised controlled trial. <a href="https://doi.org/10.1016/s0140-6736(02)11600-x"><i>Lancet</i>. 2002;360(9346):1623-30.</a> PMID 12457784</li>
+    <li id="r36">Heart Protection Study Collaborative Group. MRC/BHF Heart Protection Study of cholesterol lowering with simvastatin in 20,536 high-risk individuals: a randomised placebo-controlled trial. <a href="https://doi.org/10.1016/S0140-6736(02)09327-3"><i>Lancet</i>. 2002;360(9326):7-22.</a> PMID 12114036</li>
+    <li id="r37">Ott BR, Daiello LA, Dahabreh IJ, et al. Do statins impair cognition? A systematic review and meta-analysis of randomized controlled trials. <a href="https://doi.org/10.1007/s11606-014-3115-3"><i>J Gen Intern Med</i>. 2015;30(3):348-58.</a> PMID 25575908</li>
+    <li id="r38">Giugliano RP, Mach F, Zavitz K, et al. Cognitive function in a randomized trial of evolocumab. <a href="https://doi.org/10.1056/NEJMoa1701131"><i>N Engl J Med</i>. 2017;377(7):633-643.</a> PMID 28813214</li>
+    <li id="r39">Gencer B, Mach F, Guo J, et al. Cognition after lowering LDL-cholesterol with evolocumab. <a href="https://doi.org/10.1016/j.jacc.2020.03.039"><i>J Am Coll Cardiol</i>. 2020;75(18):2283-2293.</a> PMID 32381158</li>
+    <li id="r40">Benn M, Nordestgaard BG, Frikke-Schmidt R, et al. Low LDL cholesterol, PCSK9 and HMGCR genetic variation, and risk of Alzheimer's disease and Parkinson's disease: Mendelian randomisation study. <a href="https://doi.org/10.1136/bmj.j1648"><i>BMJ</i>. 2017;357:j1648.</a> PMID 28438747</li>
+    <li id="r41">Iwagami M, Qizilbash N, Gregson J, et al. Blood cholesterol and risk of dementia in more than 1.8 million people over two decades: a retrospective cohort study. <a href="https://doi.org/10.1016/S2666-7568(21)00150-1"><i>Lancet Healthy Longev</i>. 2021;2(8):e498-e506.</a> PMID 36097999</li>
+    <li id="r42">Olmastroni E, Molari G, De Beni N, et al. Statin use and risk of dementia or Alzheimer's disease: a systematic review and meta-analysis of observational studies. <a href="https://doi.org/10.1093/eurjpc/zwab208"><i>Eur J Prev Cardiol</i>. 2022;29(5):804-814.</a> PMID 34871380</li>
+    <li id="r43">Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. <a href="https://doi.org/10.1016/S0140-6736(24)01296-0"><i>Lancet</i>. 2024;404(10452):572-628.</a> PMID 39096926</li>
+    <li id="r44">Lee M, Lee KJ, Kim J, et al. Low-density lipoprotein cholesterol levels and risk of incident dementia: a distributed network analysis using common data models. <a href="https://doi.org/10.1136/jnnp-2024-334708"><i>J Neurol Neurosurg Psychiatry</i>. 2025;96(10):981-989.</a> PMID 40169354</li>
+    <li id="r45">Nordestgaard LT, Hanson A, Sanderson E, et al. Cholesterol-lowering drug targets reduce risk of dementia: Mendelian randomization and meta-analyses of 1 million individuals. <a href="https://doi.org/10.1002/alz.70638"><i>Alzheimers Dement</i>. 2025;21(10):e70638.</a> PMID 41059729</li>
+    <li id="r46">Cholesterol Treatment Trialists' (CTT) Collaboration. Assessment of adverse effects attributed to statin therapy in product labels: a meta-analysis of double-blind randomised controlled trials. <a href="https://doi.org/10.1016/S0140-6736(25)01578-8"><i>Lancet</i>. 2026;407(10529):689-703.</a> PMID 41655587</li>
+    <li id="r47">Cholesterol Treatment Trialists' (CTT) Collaborators; Mihaylova B, Emberson J, et al. The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials. <a href="https://doi.org/10.1016/S0140-6736(12)60367-5"><i>Lancet</i>. 2012;380(9841):581-90.</a> PMID 22607822</li>
+    <li id="r48">Hong LW, Chiu HH, Chiu PY, et al. Interactions between minimal amount of exercise and low-density lipoprotein cholesterol on incident dementia after stroke. <a href="https://doi.org/10.1016/j.isci.2026.116806"><i>iScience</i>. 2026;29(8):116806.</a> PMID 42519014</li>
+    <li id="r49">Mukumbi K, Liu Y, Shi Z, et al. Low-density lipoprotein cholesterol and dementia risk: integrating Mendelian randomization and target trial emulation within the heart-brain axis. <a href="https://doi.org/10.64898/2026.06.10.26355413"><i>medRxiv</i>. 2026 (preprint，未經同儕審查).</a> PMID 42369461</li>
+    <li id="r50">Bohula EA, Wiviott SD, Giugliano RP, et al. Prevention of stroke with the addition of ezetimibe to statin therapy in patients with acute coronary syndrome in IMPROVE-IT. <a href="https://doi.org/10.1161/CIRCULATIONAHA.117.029095"><i>Circulation</i>. 2017;136(25):2440-2450.</a> PMID 28972004</li>
+    <li id="r51">Amarenco P, Kim JS, Labreuche J, et al. Intracranial hemorrhage in the TST trial. <a href="https://doi.org/10.1161/STROKEAHA.121.035846"><i>Stroke</i>. 2022;53(2):457-462.</a> PMID 34963300</li>
+    <li id="r52">Toth PP, Descamps O, Genest J, et al. Pooled safety analysis of evolocumab in over 6000 patients from double-blind and open-label extension studies. <a href="https://doi.org/10.1161/CIRCULATIONAHA.116.025233"><i>Circulation</i>. 2017;135(19):1819-1831.</a> PMID 28249876</li>
+    <li id="r53">Björkhem I, Meaney S. Brain cholesterol: long secret life behind a barrier. <a href="https://doi.org/10.1161/01.ATV.0000120374.59826.1b"><i>Arterioscler Thromb Vasc Biol</i>. 2004;24(5):806-15.</a> PMID 14764421</li>
+  </ol>
+
+  <h3>縮寫對照</h3>
+  <p class="note">ASCVD：動脈粥狀硬化性心血管疾病 (atherosclerotic cardiovascular disease)　|　CTT：Cholesterol Treatment Trialists' Collaboration　|　ICH：腦出血 (intracerebral hemorrhage)　|　LDL-C：低密度脂蛋白膽固醇　|　MR：孟德爾隨機化 (Mendelian randomization)　|　PCSK9：proprotein convertase subtilisin-kexin type 9　|　RCT：隨機對照試驗　|　SMD：標準化平均差</p>
+</section>
+
+</main>
+
+<footer>
+  <p style="margin:0 0 4px"><b>謝慕揚 MD, PhD, FESC</b></p>
+  <p style="margin:0">本文件僅供醫療專業人員教學參考</p>
+</footer>
+
+<script>
+(function(){
+  var rows=[
+    ["SPARCL (atorvastatin 80 mg, post hoc)",1.68,1.09,2.59,1],
+    ["HPS 全體 (simvastatin 40 mg)",0.95,0.65,1.40,0],
+    ["Hackam 2011：23 個 RCT",1.10,0.86,1.41,0],
+    ["McKinney 2012：31 個 RCT",1.08,0.88,1.32,0],
+    ["Judge 2019：39 個 RCT，全體",1.12,0.98,1.28,0],
+    ["Judge 2019：次級預防",1.18,1.00,1.38,0],
+    ["CTT 2010：26 個 RCT，每 1 mmol/L",1.12,0.93,1.35,0],
+    ["CTT 2010 加入 SPARCL、CORONA",1.21,1.05,1.41,0],
+    ["Sun 2019：降脂試驗，每 1 mmol/L",1.17,1.03,1.32,0],
+    ["FOURIER (evolocumab)",1.16,0.68,1.98,0],
+    ["ODYSSEY OUTCOMES (alirocumab)",0.83,0.42,1.65,0],
+    ["Patti 2023：LDL-C <40 mg/dL",0.89,0.66,1.20,0]
+  ];
+  var svg=document.getElementById("forest"),NS="http://www.w3.org/2000/svg";
+  var x0=330,x1=720,lo=Math.log(0.4),hi=Math.log(3),top=50,rh=38;
+  function X(v){return x0+(Math.log(v)-lo)/(hi-lo)*(x1-x0);}
+  function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;svg.appendChild(e);return e;}
+  var bottom=top+rows.length*rh;
+  el("text",{x:10,y:24,"font-size":14,"font-weight":700,fill:"#1a2740"},"研究");
+  el("text",{x:890,y:24,"font-size":14,"font-weight":700,fill:"#1a2740","text-anchor":"end"},"估計值 (95% CI)");
+  [0.5,1,2,3].forEach(function(t){
+    el("line",{x1:X(t),x2:X(t),y1:top-12,y2:bottom,stroke:t===1?"#2d3436":"#dcdde1","stroke-width":t===1?1.5:1,"stroke-dasharray":t===1?"":"4 4"});
+    el("text",{x:X(t),y:bottom+20,"font-size":13,fill:"#636e72","text-anchor":"middle"},t);
+  });
+  el("text",{x:X(0.63),y:bottom+42,"font-size":13,fill:"#636e72","text-anchor":"middle"},"← 治療組出血較少");
+  el("text",{x:X(1.75),y:bottom+42,"font-size":13,fill:"#636e72","text-anchor":"middle"},"治療組出血較多 →");
+  rows.forEach(function(r,i){
+    var y=top+i*rh+rh/2,c=r[4]?"#ba181b":"#0072bc";
+    if(i%2===0)svg.insertBefore(el("rect",{x:0,y:y-rh/2,width:900,height:rh,fill:"#f0f4f8"}),svg.firstChild);
+    el("text",{x:10,y:y+5,"font-size":14,fill:"#2d3436"},r[0]);
+    el("line",{x1:X(r[2]),x2:X(r[3]),y1:y,y2:y,stroke:c,"stroke-width":2.5});
+    el("rect",{x:X(r[1])-6,y:y-6,width:12,height:12,fill:c});
+    el("text",{x:890,y:y+5,"font-size":14,fill:"#2d3436","text-anchor":"end"},r[1].toFixed(2)+" ("+r[2].toFixed(2)+"–"+r[3].toFixed(2)+")");
+  });
+})();
+</script>
+</body>
+</html>

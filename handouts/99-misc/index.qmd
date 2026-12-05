@@ -9,10 +9,14 @@ resources:
   - "Clinical_Uncertainty_Teaching_Module.html"
   - "Clinical_Remediation_Blueprint.html"
   - "AMEE_2026_Harden_Plenary_Taxi_Ride.html"
+  - "LDL_Lowering_ICH_Dementia_Evidence_Review.html"
   - "AMEE_2026_Preconference_Workshops_Literature_Review.pdf"
 ---
 
 ## 精選簡報 Featured Slide Decks
+
+- **[LDL 降太低，會腦出血、會失智？— Lower LDL-C, ICH and Dementia (文獻回顧網頁，可手機開啟)](LDL_Lowering_ICH_Dementia_Evidence_Review.html){target="_blank"}**
+  *文獻回顧：把當年提出「降 LDL-C 會腦出血、會失智」的文獻找出來（MRFIT、SPARCL、開灤世代、Muldoon、OSLER、FDA 2012 警語），再逐一對照後來的隨機試驗、CTT 個人資料統合分析與孟德爾隨機化。結論是失智這一條基本被推翻，腦出血則是小而真實、被放大解讀。附森林圖、錯誤來源總整理（反向因果、通報偏差、post hoc、相對風險取代絕對風險）、尚未被推翻的部分與臨床應用。53 篇文獻均附 DOI 與 PMID。*
 
 - **[台大內科住院醫師之如何訂定自我進修計劃 (互動簡報，可手機開啟)](Self_Directed_Learning_Plan_2026.html){target="_blank"}**
   *46 張投影片：ILP 個人化學習計劃、自我調節學習循環、六大核心能力（Drake's Version 1.0）、FOAM 與 AI 使用界線、刻意練習與 SNAPPS、POCUS 分級路徑、寫作與研究工具鏈、時間管理、90 天啟動清單。鍵盤 ← → 或滑動切換投影片*
