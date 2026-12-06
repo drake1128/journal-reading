@@ -95,6 +95,7 @@ style: |
     color: #555;
   }
   .qr img { width: 110px; height: 110px; border: 1px solid #dcdde1; }
+  section:has(.qr) blockquote, section:has(.qr) ul { margin-right: 130px; }
 footer: '謝慕揚 MD, PhD, FESC | Weekly CV Journal Review | 2026-11-27 ~ 2026-12-04'
 ---
 
@@ -516,6 +517,11 @@ footer: '謝慕揚 MD, PhD, FESC | Weekly CV Journal Review | 2026-11-27 ~ 2026-
 ### 2. **OnScene**：院前 ECPR 存活翻倍（OR 2.72）但非隨機；INCEPTION 隨機為中性
 ### 3. **IRIS-MAIN**：左主幹 PCI vs CABG 十年死亡 HR 1.00（P=0.99）— 沒差異 ≠ 等效，回到 Heart Team
 ### 4. **SYNCHRONIZE-2**：survodutide 減重 −9.8%，但未測 CV 終點
+---
+
+<!-- _class: lead -->
+# 💎 Take Home Message（續）
+
 ### 5. **ABC-FFR**：串聯 FFR 效應真實但無臨床意義（降 0.01）
 ### 6. **OCEAN-Mitral**：M-TEER 做到殘餘 ≤1+ 更好（HR 0.60），分病因；失敗後有 subvalvular spacer
 ### 7. **TAVI**：Perclose 鞘後放減閉合失敗；傳導系統每兩人一人落在群體框外 → 病人專屬導航
